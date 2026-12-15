@@ -1,6 +1,9 @@
 # lib/generate_log.py
 from datetime import datetime
-import requests
+try:
+    import requests
+except ImportError:
+    requests = None
 
 def generate_log(data):
     if not isinstance(data, list):
